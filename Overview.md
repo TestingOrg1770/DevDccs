@@ -2,7 +2,7 @@
 title: "Overview"
 ---
 
-# Project Overview: CloudSync API
+# Project Overview: CloudSync APIs
 
 ## Introduction
 
