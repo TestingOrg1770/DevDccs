@@ -2,7 +2,7 @@
 title: "Sync Engine"
 ---
 
-# Sync Engine Mechanics
+# Sync Engine Mechanic
 
 ## Architecture Overview
 
