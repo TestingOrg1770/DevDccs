@@ -29,8 +29,16 @@
 version: 2
 scope: all
 source:
-  branch: qa-run/qa-20261208-131013/t-br010
+  branch: qa-run/qa-20261208-131013/t-br011a
 navigation:
+  - id: cmxeekhow0239tgunujbz20fg
+    tab: BR 011
+    roles:
+      - "*"
+    children:
+      - id: cmxeeki0y023btgunl8g11434
+        page: qa-runs/qa-20261208-131013/tab-br011/page-br011.md
+        title: Conflict
   - id: cmxeejwng022ytguneq2s6w1x
     tab: BR br009
     roles:
