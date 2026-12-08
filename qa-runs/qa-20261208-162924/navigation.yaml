@@ -40,7 +40,16 @@ navigation:
         group: Getting Started
         expanded: false
         hidden: false
-        children: []
+        children:
+          - id: cmxel7mp804ustgun7hvsmc9h
+            page: qa-runs/qa-20261208-162924/guides/quickstart.md
+            title: Quickstart
+          - id: cmxel7oi804uutgun7ahupl76
+            page: qa-runs/qa-20261208-162924/guides/installation.md
+            title: Installation
+          - id: cmxel7q0j04uwtgun8ru4yal2
+            page: qa-runs/qa-20261208-162924/guides/components.md
+            title: Components
       - id: cmxel7ekd04uktgunmqvgqzvh
         group: Advanced
         expanded: false
@@ -50,7 +59,19 @@ navigation:
             group: Deep Dive
             expanded: false
             hidden: false
-            children: []
+            children:
+              - id: cmxel7tjm04v0tgunpmtct33a
+                page: qa-runs/qa-20261208-162924/guides/deep-dive-topic.md
+                title: Deep Dive Topic
+          - id: cmxel7rss04uytgun60a744jp
+            page: qa-runs/qa-20261208-162924/guides/media.md
+            title: Media
+          - id: cmxel7uzt04v2tgunriltnr30
+            page: qa-runs/qa-20261208-162924/guides/seo-page.md
+            title: SEO Page
+          - id: cmxel7whv04v4tgun6q4g0r1c
+            page: qa-runs/qa-20261208-162924/guides/noindex-page.md
+            title: Hidden From Search Engines
       - id: cmxel7emu04uqtgun5bpmgeep
         separator: More
   - id: cmxel7eh604uetgundgjmyn39
@@ -66,10 +87,46 @@ navigation:
           - reader-organisation
           - admin
           - editor
-        children: []
+        children:
+          - id: cmxel81a804vatgunlnq9h47r
+            page: qa-runs/qa-20261208-162924/reference/org-handbook.md
+            title: Org Handbook
+          - id: cmxel82ra04vctguncf3x22o5
+            page: qa-runs/qa-20261208-162924/reference/org-public-attempt.md
+            title: Org Public Attempt
+            roles:
+              - "*"
+      - id: cmxel7y8804v6tgunld8qpboc
+        page: qa-runs/qa-20261208-162924/reference/admin-only.md
+        title: Admin Only
+        roles:
+          - admin
+      - id: cmxel7zsz04v8tgun1klaoxkd
+        page: qa-runs/qa-20261208-162924/reference/partner-guide.md
+        title: Partner Guide
+        roles:
+          - partner
+      - id: cmxel84g204vetguny72av2ue
+        page: qa-runs/qa-20261208-162924/reference/internal-notes.md
+        title: Internal Notes
+        internal: true
+      - id: cmxel86bo04vgtgunpd3w05j6
+        page: qa-runs/qa-20261208-162924/reference/glossary.md
+        title: Glossary
+      - id: cmxel87z304vitgun6nspq4g3
+        page: qa-runs/qa-20261208-162924/reference/faq.md
+        title: FAQ
   - id: cmxel7eig04ugtgunboa7l2zo
     tab: Changelog
     mode: changelog
     roles:
       - "*"
-    children: []
+    children:
+      - id: cmxel89iu04vktgunucu10qr5
+        page: qa-runs/qa-20261208-162924/changelog/release-1-0.md
+        title: Release 1.0
+  - apiReference: true
+    children:
+      - id: cmxel8bxy04vntgun3vei8ppg
+        api: qa-runs/qa-20261208-162924/apis/qa-store.yaml
+        name: qa-store
