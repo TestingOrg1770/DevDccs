@@ -29,7 +29,7 @@
 version: 2
 scope: all
 source:
-  branch: qa-run/qa-20261208-162924/seed
+  branch: qa-run/qa-20261208-162924/t-nav011
 navigation:
   - id: cmxel7e4z04uctgun3orpo14o
     tab: Guides
@@ -74,6 +74,16 @@ navigation:
             title: Hidden From Search Engines
       - id: cmxel7emu04uqtgun5bpmgeep
         separator: More
+  - id: cmxelz6o405emtgunonhlddcg
+    tab: Second
+    roles:
+      - "*"
+    children: []
+  - id: cmxelz6c505ektgunntdeosi6
+    tab: First
+    roles:
+      - "*"
+    children: []
   - id: cmxel7eh604uetgundgjmyn39
     tab: Reference
     roles:
