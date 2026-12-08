@@ -2,6 +2,4 @@
 title: "Glossary"
 ---
 
-**Fixture** — a known starting state.
-
-**Publication** — an immutable snapshot of the site.
+e010-pub-save-qa-20261208-162924
