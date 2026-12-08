@@ -1,0 +1,132 @@
+# DocMind navigation — edit and re-upload to bulk-link repository files.
+#
+# • Order here defines the sidebar order (top to bottom).
+# • Move a path out of "unlinked" into "navigation" to link it.
+# • Anything in scope that you remove from this file is DELETED on apply.
+# • page: <repo path or existing page slug>   api: <repo path or existing spec slug>
+# • Nest with "group:" inside a "tab:". The "apiReference:" rail holds api specs,
+#   page docs, and "group:" folders (a folder holds any number of specs and docs).
+# • WHERE the "apiReference:" entry sits among the "tab:" entries is where the
+#   API Reference tab appears in the tab bar — move it up or down to reposition.
+# • A "separator: <label>" is a static sidebar heading (not a page or group).
+# • A "group:" accepts optional "icon:", "expanded: true|false" and "hidden: true|false".
+# • A "page:" accepts an optional "icon:" (sidebar icon name) alongside its "title:".
+# • An "api:" accepts an optional "name:" and "icon:" — both are per-branch and
+#   override the spec's project-wide name / Overview-page icon on this branch.
+# • A "tab:" accepts an optional "icon:" too — same rule: present only when set,
+#   and removing the line leaves the current icon alone rather than clearing it.
+# • A "tab:" accepts an optional "mode: changelog|release_notes" — omit it for a
+#   normal documentation Tab. "release_notes" holds one page per release; a
+#   "changelog" Tab renders a single timeline.
+# • "roles: [admin, editor]" controls who can see a tab/group/page — "*" means
+#   everyone. A "tab:" always shows its roles (every Tab has one); on a
+#   "group:"/"page:" the line is only present when explicitly set — removing
+#   it means "inherit from its parent", it does not reset access to "*".
+# • "id:" is a stable identity DocMind manages — LEAVE IT ALONE. It is what makes
+#   renaming a tab/group a rename (keeping its pages) rather than deleting it and
+#   creating a new one. Omit it only when hand-writing a brand-new entry.
+# • "version", "scope" and "source" are metadata — leave them untouched.
+version: 2
+scope: all
+source:
+  branch: qa-run/qa-20261208-131013/seed
+navigation:
+  - id: cmxee3v3h00zitgunbp4lmr41
+    tab: Guides
+    roles:
+      - "*"
+    children:
+      - id: cmxee3vgi00zotgune4u443q3
+        group: Getting Started
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxee46av0102tgun9xomzy5n
+            page: qa-runs/qa-20261208-131013/guides/components.md
+            title: Components
+          - id: cmxee44u70100tgunv1k1i4m6
+            page: qa-runs/qa-20261208-131013/guides/installation.md
+            title: Installation
+          - id: cmxee42zm00zytgun6szh497w
+            page: qa-runs/qa-20261208-131013/guides/quickstart.md
+            title: Quickstart
+      - id: cmxee3vha00zqtgun9ra7yqyi
+        group: Advanced
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxee3vi000zstgunuko8cr3y
+            group: Deep Dive
+            expanded: false
+            hidden: false
+            children:
+              - id: cmxee494a0106tgunmw1hr0oz
+                page: qa-runs/qa-20261208-131013/guides/deep-dive-topic.md
+                title: Deep Dive Topic
+          - id: cmxee4c3a010atgun14y49w2v
+            page: qa-runs/qa-20261208-131013/guides/noindex-page.md
+            title: Hidden From Search Engines
+          - id: cmxee47rb0104tgunjc2mqx19
+            page: qa-runs/qa-20261208-131013/guides/media.md
+            title: Media
+          - id: cmxee4ajf0108tguntf07w2ei
+            page: qa-runs/qa-20261208-131013/guides/seo-page.md
+            title: SEO Page
+      - id: cmxee3vju00zwtgunp1shq1kd
+        separator: More
+  - id: cmxee3veb00zktgunugf3ildd
+    tab: Reference
+    roles:
+      - "*"
+    children:
+      - id: cmxee4dfu010ctgun2txbgj4v
+        page: qa-runs/qa-20261208-131013/reference/admin-only.md
+        title: Admin Only
+        roles:
+          - admin
+      - id: cmxee4mlz010otgunixehhqp0
+        page: qa-runs/qa-20261208-131013/reference/faq.md
+        title: FAQ
+      - id: cmxee4l81010mtgune18kbf6m
+        page: qa-runs/qa-20261208-131013/reference/glossary.md
+        title: Glossary
+      - id: cmxee4juz010ktgunnt95xa3c
+        page: qa-runs/qa-20261208-131013/reference/internal-notes.md
+        title: Internal Notes
+        internal: true
+      - id: cmxee3vis00zutgun51c8ypjv
+        group: Organisation Only
+        expanded: false
+        hidden: false
+        roles:
+          - reader-organisation
+          - admin
+          - editor
+        children:
+          - id: cmxee4gc3010gtguns0igc2pi
+            page: qa-runs/qa-20261208-131013/reference/org-handbook.md
+            title: Org Handbook
+          - id: cmxee4igi010itgunppiiagd9
+            page: qa-runs/qa-20261208-131013/reference/org-public-attempt.md
+            title: Org Public Attempt
+            roles:
+              - "*"
+      - id: cmxee4ewc010etguna9by4t50
+        page: qa-runs/qa-20261208-131013/reference/partner-guide.md
+        title: Partner Guide
+        roles:
+          - partner
+  - id: cmxee3vf900zmtgunpd4efkzh
+    tab: Changelog
+    mode: changelog
+    roles:
+      - "*"
+    children:
+      - id: cmxee4o33010qtgunv6ou8100
+        page: qa-runs/qa-20261208-131013/changelog/release-1-0.md
+        title: Release 1.0
+  - apiReference: true
+    children:
+      - id: cmxee4pw8010stgun84tgfws2
+        api: qa-runs/qa-20261208-131013/apis/qa-store.yaml
+        name: qa-store
