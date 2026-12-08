@@ -40,7 +40,10 @@ navigation:
         group: Getting Started
         expanded: false
         hidden: false
-        children: []
+        children:
+          - id: cmxee23g300smtgun38ga3lws
+            page: qa-runs/qa-20261208-130912/guides/quickstart.md
+            title: Quickstart
       - id: cmxee1xlz00qotgunccw1p5x1
         group: Advanced
         expanded: false
