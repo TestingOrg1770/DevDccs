@@ -1,0 +1,182 @@
+openapi: 3.0.3
+info:
+  title: QA Store API
+  version: 1.0.0
+  description: Throwaway API used by the DocMind QA run. Marker quetzalapi.
+tags:
+  - name: pets
+    description: Pet operations
+  - name: orders
+    description: Order operations
+  - name: admin
+    description: Admin operations
+paths:
+  /pets/v1:
+    get:
+      tags: [pets]
+      operationId: listPetsV1
+      summary: List pets (v1)
+      responses:
+        '200':
+          description: OK
+  /pets/v2:
+    get:
+      tags: [pets]
+      operationId: listPetsV2
+      summary: List pets (v2)
+      responses:
+        '200':
+          description: OK
+  /pets/v3:
+    get:
+      tags: [pets]
+      operationId: listPetsV3
+      summary: List pets (v3)
+      responses:
+        '200':
+          description: OK
+  /pets/v4:
+    get:
+      tags: [pets]
+      operationId: listPetsV4
+      summary: List pets (v4)
+      responses:
+        '200':
+          description: OK
+  /pets/v5:
+    get:
+      tags: [pets]
+      operationId: listPetsV5
+      summary: List pets (v5)
+      responses:
+        '200':
+          description: OK
+  /pets/v6:
+    get:
+      tags: [pets]
+      operationId: listPetsV6
+      summary: List pets (v6)
+      responses:
+        '200':
+          description: OK
+  /pets/v7:
+    get:
+      tags: [pets]
+      operationId: listPetsV7
+      summary: List pets (v7)
+      responses:
+        '200':
+          description: OK
+  /pets/v8:
+    get:
+      tags: [pets]
+      operationId: listPetsV8
+      summary: List pets (v8)
+      responses:
+        '200':
+          description: OK
+  /orders/v1:
+    post:
+      tags: [orders]
+      operationId: createOrderV1
+      summary: Create order (v1)
+      responses:
+        '200':
+          description: OK
+  /orders/v2:
+    post:
+      tags: [orders]
+      operationId: createOrderV2
+      summary: Create order (v2)
+      responses:
+        '200':
+          description: OK
+  /orders/v3:
+    post:
+      tags: [orders]
+      operationId: createOrderV3
+      summary: Create order (v3)
+      responses:
+        '200':
+          description: OK
+  /orders/v4:
+    post:
+      tags: [orders]
+      operationId: createOrderV4
+      summary: Create order (v4)
+      responses:
+        '200':
+          description: OK
+  /orders/v5:
+    post:
+      tags: [orders]
+      operationId: createOrderV5
+      summary: Create order (v5)
+      responses:
+        '200':
+          description: OK
+  /orders/v6:
+    post:
+      tags: [orders]
+      operationId: createOrderV6
+      summary: Create order (v6)
+      responses:
+        '200':
+          description: OK
+  /orders/v7:
+    post:
+      tags: [orders]
+      operationId: createOrderV7
+      summary: Create order (v7)
+      responses:
+        '200':
+          description: OK
+  /orders/v8:
+    post:
+      tags: [orders]
+      operationId: createOrderV8
+      summary: Create order (v8)
+      responses:
+        '200':
+          description: OK
+  /admin/v1:
+    delete:
+      tags: [admin]
+      operationId: purgeV1
+      summary: Purge cache (v1)
+      responses:
+        '200':
+          description: OK
+  /admin/v2:
+    delete:
+      tags: [admin]
+      operationId: purgeV2
+      summary: Purge cache (v2)
+      responses:
+        '200':
+          description: OK
+  /admin/v3:
+    delete:
+      tags: [admin]
+      operationId: purgeV3
+      summary: Purge cache (v3)
+      responses:
+        '200':
+          description: OK
+  /admin/v4:
+    delete:
+      tags: [admin]
+      operationId: purgeV4
+      summary: Purge cache (v4)
+      responses:
+        '200':
+          description: OK
+  /admin/internal:
+    get:
+      tags: [admin]
+      operationId: internalDiagnostics
+      summary: Internal diagnostics
+      x-docmind-internal: true
+      responses:
+        '200':
+          description: OK
