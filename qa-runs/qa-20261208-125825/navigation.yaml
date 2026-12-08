@@ -1,0 +1,150 @@
+# DocMind navigation — edit and re-upload to bulk-link repository files.
+#
+# • Order here defines the sidebar order (top to bottom).
+# • Move a path out of "unlinked" into "navigation" to link it.
+# • Anything in scope that you remove from this file is DELETED on apply.
+# • page: <repo path or existing page slug>   api: <repo path or existing spec slug>
+# • Nest with "group:" inside a "tab:". The "apiReference:" rail holds api specs,
+#   page docs, and "group:" folders (a folder holds any number of specs and docs).
+# • WHERE the "apiReference:" entry sits among the "tab:" entries is where the
+#   API Reference tab appears in the tab bar — move it up or down to reposition.
+# • A "separator: <label>" is a static sidebar heading (not a page or group).
+# • A "group:" accepts optional "icon:", "expanded: true|false" and "hidden: true|false".
+# • A "page:" accepts an optional "icon:" (sidebar icon name) alongside its "title:".
+# • An "api:" accepts an optional "name:" and "icon:" — both are per-branch and
+#   override the spec's project-wide name / Overview-page icon on this branch.
+# • A "tab:" accepts an optional "icon:" too — same rule: present only when set,
+#   and removing the line leaves the current icon alone rather than clearing it.
+# • A "tab:" accepts an optional "mode: changelog|release_notes" — omit it for a
+#   normal documentation Tab. "release_notes" holds one page per release; a
+#   "changelog" Tab renders a single timeline.
+# • "roles: [admin, editor]" controls who can see a tab/group/page — "*" means
+#   everyone. A "tab:" always shows its roles (every Tab has one); on a
+#   "group:"/"page:" the line is only present when explicitly set — removing
+#   it means "inherit from its parent", it does not reset access to "*".
+# • "id:" is a stable identity DocMind manages — LEAVE IT ALONE. It is what makes
+#   renaming a tab/group a rename (keeping its pages) rather than deleting it and
+#   creating a new one. Omit it only when hand-writing a brand-new entry.
+# • "version", "scope" and "source" are metadata — leave them untouched.
+version: 2
+scope: all
+source:
+  branch: qa-run/qa-20261208-125825/t-br006
+navigation:
+  - id: cmxedpsg100c0tgunw1h2qztl
+    tab: BR br005
+    roles:
+      - "*"
+    children:
+      - id: cmxedpsq600c2tgun7rgi2db4
+        page: qa-runs/qa-20261208-125825/tab-br005/page-br005.md
+        title: Page br005
+  - id: cmxedpwpf00c5tgunk2ihb9s8
+    tab: BR br006
+    roles:
+      - "*"
+    children:
+      - id: cmxedpx0p00c7tgun53zyioct
+        page: qa-runs/qa-20261208-125825/tab-br006/page-br006.md
+        title: Page br006
+  - id: cmxedpfxg00bttgun4tiz27br
+    tab: Only B
+    roles:
+      - "*"
+    children: []
+  - id: cmxedpfa100brtguns73nnkm4
+    tab: Renamed on A
+    roles:
+      - "*"
+    children: []
+  - id: cmxedo3bu009htgunr20qkhp7
+    tab: Tab e001
+    roles:
+      - "*"
+    children:
+      - id: cmxedo3mt009jtgunpyipucwj
+        group: Group e001
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedo3ns009ltgunyz44lcvz
+            page: qa-runs/qa-20261208-125825/tab-e001/page-e001.md
+            title: Page E001
+  - id: cmxedo9xh009otgun1xi9ip5a
+    tab: Tab e003
+    roles:
+      - "*"
+    children:
+      - id: cmxedoa83009qtguncw9jba00
+        group: Group e003
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedoa8z009stgun6vjlk1i6
+            page: qa-runs/qa-20261208-125825/tab-e003/page-e003.md
+            title: Page E003
+  - id: cmxedodi900abtgun6sxn0wfp
+    tab: Tab e006
+    roles:
+      - "*"
+    children:
+      - id: cmxedodse00adtgunyepy0nr8
+        group: Group e006
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedodtn00aftgunjl7fdaxk
+            page: qa-runs/qa-20261208-125825/tab-e006/page-e006.md
+            title: Reload Check
+  - id: cmxedojmf00altgun36jv2188
+    tab: Tab e007
+    roles:
+      - "*"
+    children:
+      - id: cmxedojzh00antgunbc2fa3p9
+        group: Group e007
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedok0a00aptgun2qltr0ll
+            page: qa-runs/qa-20261208-125825/tab-e007/page-e007.md
+            title: No change
+  - id: cmxedoo6100autgun3vkxbeea
+    tab: Tab e008
+    roles:
+      - "*"
+    children:
+      - id: cmxedoogv00awtgunybjt5xau
+        group: Group e008
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedoohv00aytgunnqzlp16d
+            page: qa-runs/qa-20261208-125825/tab-e008/page-e008.md
+            title: Shrink
+  - id: cmxedoudb00b2tgunmyz59cs3
+    tab: Tab e009
+    roles:
+      - "*"
+    children:
+      - id: cmxedouov00b4tgunz2w0yvj5
+        group: Group e009
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedoupz00b6tgunlq4ta0dk
+            page: qa-runs/qa-20261208-125825/tab-e009/page-e009.md
+            title: Conflict
+  - id: cmxedoylw00bbtgun5p1gpcpd
+    tab: Tab e011
+    roles:
+      - "*"
+    children:
+      - id: cmxedoyya00bdtgunv6a5b5iv
+        group: Group e011
+        expanded: false
+        hidden: false
+        children:
+          - id: cmxedoyze00bftgunwryic2lx
+            page: qa-runs/qa-20261208-125825/tab-e011/page-e011.md
+            title: Old title
