@@ -29,7 +29,7 @@
 version: 2
 scope: all
 source:
-  branch: qa-run/qa-20261208-131013/seed
+  branch: qa-run/qa-20261208-131013/t-nav011
 navigation:
   - id: cmxee3v3h00zitgunbp4lmr41
     tab: Guides
@@ -74,6 +74,16 @@ navigation:
             title: SEO Page
       - id: cmxee3vju00zwtgunp1shq1kd
         separator: More
+  - id: cmxeei4ng01u3tgunkliycgmj
+    tab: Second
+    roles:
+      - "*"
+    children: []
+  - id: cmxeei4b401u1tgun46t4wc2e
+    tab: First
+    roles:
+      - "*"
+    children: []
   - id: cmxee3veb00zktgunugf3ildd
     tab: Reference
     roles:
