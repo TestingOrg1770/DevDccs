@@ -29,8 +29,16 @@
 version: 2
 scope: all
 source:
-  branch: qa-run/qa-20261208-131013/seed
+  branch: qa-run/qa-20261208-131013/t-br009
 navigation:
+  - id: cmxeejwng022ytguneq2s6w1x
+    tab: BR br009
+    roles:
+      - "*"
+    children:
+      - id: cmxeejwzj0230tgunnc8vsplx
+        page: qa-runs/qa-20261208-131013/tab-br009/page-br009.md
+        title: Page br009
   - id: cmxee3v3h00zitgunbp4lmr41
     tab: Guides
     roles:
