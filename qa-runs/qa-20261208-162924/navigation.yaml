@@ -29,7 +29,7 @@
 version: 2
 scope: all
 source:
-  branch: qa-run/qa-20261208-162924/t-br009
+  branch: qa-run/qa-20261208-162924/t-br010
 navigation:
   - id: cmxem07eb05g7tgunx62wax6v
     tab: BR br009
@@ -39,6 +39,14 @@ navigation:
       - id: cmxem07qv05g9tguntn34kkbv
         page: qa-runs/qa-20261208-162924/tab-br009/page-br009.md
         title: Page br009
+  - id: cmxem0i0m05gctgun85u5vt7l
+    tab: BR br010
+    roles:
+      - "*"
+    children:
+      - id: cmxem0id405getgun7rll1qf1
+        page: qa-runs/qa-20261208-162924/tab-br010/page-br010.md
+        title: Page br010
   - id: cmxel7e4z04uctgun3orpo14o
     tab: Guides
     roles:
