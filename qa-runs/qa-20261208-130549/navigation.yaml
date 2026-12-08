@@ -40,7 +40,16 @@ navigation:
         group: Getting Started
         expanded: false
         hidden: false
-        children: []
+        children:
+          - id: cmxedxwtv00fotgun9cq0tt1x
+            page: qa-runs/qa-20261208-130549/guides/components.md
+            title: Components
+          - id: cmxedxvct00fmtguno8vvzyoi
+            page: qa-runs/qa-20261208-130549/guides/installation.md
+            title: Installation
+          - id: cmxedxtdj00fktgungaz2itda
+            page: qa-runs/qa-20261208-130549/guides/quickstart.md
+            title: Quickstart
       - id: cmxedxlfn00fctgun27708tp5
         group: Advanced
         expanded: false
@@ -50,7 +59,19 @@ navigation:
             group: Deep Dive
             expanded: false
             hidden: false
-            children: []
+            children:
+              - id: cmxedxzpp00fstgun4o59utlx
+                page: qa-runs/qa-20261208-130549/guides/deep-dive-topic.md
+                title: Deep Dive Topic
+          - id: cmxedy2pv00fwtgunefveyqzo
+            page: qa-runs/qa-20261208-130549/guides/noindex-page.md
+            title: Hidden From Search Engines
+          - id: cmxedxy8500fqtgunft2ixp83
+            page: qa-runs/qa-20261208-130549/guides/media.md
+            title: Media
+          - id: cmxedy17l00futgun097i160m
+            page: qa-runs/qa-20261208-130549/guides/seo-page.md
+            title: SEO Page
       - id: cmxedxlih00fitgun1jqmn5cv
         separator: More
   - id: cmxedxlci00f6tgun94n6t41h
@@ -58,6 +79,21 @@ navigation:
     roles:
       - "*"
     children:
+      - id: cmxedy47h00fytgunwqv5py2y
+        page: qa-runs/qa-20261208-130549/reference/admin-only.md
+        title: Admin Only
+        roles:
+          - admin
+      - id: cmxedycl000gatgunqtnztnos
+        page: qa-runs/qa-20261208-130549/reference/faq.md
+        title: FAQ
+      - id: cmxedyb3n00g8tgunclgfwi0i
+        page: qa-runs/qa-20261208-130549/reference/glossary.md
+        title: Glossary
+      - id: cmxedy9qy00g6tgunsjio98am
+        page: qa-runs/qa-20261208-130549/reference/internal-notes.md
+        title: Internal Notes
+        internal: true
       - id: cmxedxlhb00fgtgunuhzk5teu
         group: Organisation Only
         expanded: false
@@ -66,10 +102,31 @@ navigation:
           - reader-organisation
           - admin
           - editor
-        children: []
+        children:
+          - id: cmxedy70i00g2tgundqyz0g8z
+            page: qa-runs/qa-20261208-130549/reference/org-handbook.md
+            title: Org Handbook
+          - id: cmxedy8ho00g4tguncf8ely37
+            page: qa-runs/qa-20261208-130549/reference/org-public-attempt.md
+            title: Org Public Attempt
+            roles:
+              - "*"
+      - id: cmxedy5k600g0tgunoeuaef9y
+        page: qa-runs/qa-20261208-130549/reference/partner-guide.md
+        title: Partner Guide
+        roles:
+          - partner
   - id: cmxedxldh00f8tgunh0bqb7wt
     tab: Changelog
     mode: changelog
     roles:
       - "*"
-    children: []
+    children:
+      - id: cmxedydyv00gctgun3u0jz5c3
+        page: qa-runs/qa-20261208-130549/changelog/release-1-0.md
+        title: Release 1.0
+  - apiReference: true
+    children:
+      - id: cmxedyfqh00getgun5b4rfcba
+        api: qa-runs/qa-20261208-130549/apis/qa-store.yaml
+        name: qa-store
