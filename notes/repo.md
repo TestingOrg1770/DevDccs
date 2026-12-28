@@ -14,5 +14,5 @@ This is test page
 
 
 <Frame caption="New ‘Expires In’ Field in Usage Policy">
-  {% img src="/assets/Images/image-1798486372243.png" alt="Usage policy.png" shadow="medium" width="75%" /%}
+  {% img src="/assets/Images/image-1798486372243.png" alt="Usage policy.png" shadow="strong" border="false" width="75%" /%}
 </Frame>
