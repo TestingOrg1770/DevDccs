@@ -9,16 +9,6 @@ This is test page
 
 ![Bad-Cat-Wtf-GIF-1798487772742.gif](/assets/images/Bad-Cat-Wtf-GIF-1798487772742.gif)
 
-
-
-
-
-
-
-
-
-
-
 <Info>
   qgfjvwfhwefw
 
@@ -42,3 +32,26 @@ This is test page
   2. re3gergreg
   3. ergegeg
 </Info>
+
+<table style="width: max-content; min-width: max(100%, 864px); table-layout: fixed">
+<colgroup>
+<col style="width: 125px" />
+<col style="width: 306px" />
+<col style="width: 433px" />
+</colgroup>
+<tr>
+<th colwidth="125">vwewvr</th>
+<th colwidth="306">wefwev</th>
+<th colwidth="433"></th>
+</tr>
+<tr>
+<td colwidth="125">wrvwerverwv</td>
+<td colwidth="306">A|B </td>
+<td colwidth="433"></td>
+</tr>
+<tr data-height="64" style="height: 64px">
+<td colwidth="125">wvewrv</td>
+<td colwidth="306">wefwefwevwervwefvwvwervwrevwervwerverververververvewrverververververververvwervewrververvefvervwerververververvwrververververververververververv</td>
+<td colwidth="433"></td>
+</tr>
+</table>
