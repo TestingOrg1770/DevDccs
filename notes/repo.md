@@ -33,27 +33,41 @@ This is test page
   3. ergegeg
 </Info>
 
-<table style="width: max-content; min-width: max(100%, 864px); table-layout: fixed">
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+<table style="width: max-content; min-width: max(100%, 984px); table-layout: fixed">
 <colgroup>
-<col style="width: 125px" />
-<col style="width: 306px" />
-<col style="width: 433px" />
+<col style="width: 216px" />
+<col style="width: 258px" />
+<col style="width: 253px" />
+<col style="width: 137px" />
+<col style="width: 120px" />
 </colgroup>
 <tr>
-<th colwidth="125">vwewvr</th>
-<th colwidth="306">wefwev</th>
-<th colwidth="433"></th>
+<th colwidth="216">vhvhgchgchcghxcfgcgfcfgcgfcgfxgfxfgxgfxgf</th>
+<th colwidth="258">knwekjbfkjwebfgkwerge</th>
+<th colwidth="253">fdsvdfvdfbdfbfbfrgbfdgb</th>
+<th colwidth="137">wejfbjhwefbvjerhfvhjervgjhwevgjwervghjerg</th>
+<th colwidth="120">dvdfbdfbdfbd</th>
 </tr>
 <tr>
-<td colwidth="125">wrvwerverwv</td>
-<td colwidth="306">A|B</td>
-<td colwidth="433"></td>
+<td colwidth="216">ewfbekrjghkewbfgkjwebgkjwebfgjwrhebgehjrggrg</td>
+<td colwidth="258">wegkjwnekjgfbwkjrgbjwehbgjhrewbgjhrebgjhebrgjherbgjhebrgjhberjghbejrhgberg</td>
+<td colwidth="253"></td>
+<td colwidth="137"></td>
+<td colwidth="120"></td>
 </tr>
-<tr data-height="64" style="height: 64px">
-<td colwidth="125">wvewrv</td>
-<td colwidth="306">wefwefwevwervwefvwvwervwrevwervwerverververververvewrverververververververvwervewrververvefvervwerververververvwrververververververververververv</td>
-<td colwidth="433"></td>
+<tr>
+<td colwidth="216"></td>
+<td colwidth="258"></td>
+<td colwidth="253"></td>
+<td colwidth="137"></td>
+<td colwidth="120"></td>
 </tr>
 </table>
-
-{% img src="/assets/images/image-1798527175595-1798527185802.png" tag="true" /%}
