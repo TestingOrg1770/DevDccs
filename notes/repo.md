@@ -46,7 +46,7 @@ This is test page
 </tr>
 <tr>
 <td colwidth="125">wrvwerverwv</td>
-<td colwidth="306">A|B </td>
+<td colwidth="306">A|B</td>
 <td colwidth="433"></td>
 </tr>
 <tr data-height="64" style="height: 64px">
@@ -55,3 +55,5 @@ This is test page
 <td colwidth="433"></td>
 </tr>
 </table>
+
+{% img src="/assets/images/image-1798527175595-1798527185802.png" tag="true" /%}
