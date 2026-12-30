@@ -91,4 +91,7 @@ navigation:
     tab: Integrations
     roles:
       - "*"
-    children: []
+    children:
+      - id: cmy9tp7rk0007fvunjp22xzkn
+        page: docs/how-it-works.md
+        title: How it works
