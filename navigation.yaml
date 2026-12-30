@@ -86,6 +86,7 @@ navigation:
     tab: SDKs
     roles:
       - "*"
+    menu: Tech base
     children: []
   - id: cmy9tnn3h0005fvundmojipwz
     tab: Integrations
