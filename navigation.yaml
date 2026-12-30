@@ -92,6 +92,7 @@ navigation:
     tab: Integrations
     roles:
       - "*"
+    menu: Tech base
     children:
       - id: cmy9tp7rk0007fvunjp22xzkn
         page: docs/how-it-works.md
