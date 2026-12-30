@@ -82,3 +82,8 @@ navigation:
           - id: cmww3f70w00145junl7idg0mn
             page: rbac.md
             title: Rbac
+  - id: cmy9tlput0000fvun7xfiuk2o
+    tab: SDKs
+    roles:
+      - "*"
+    children: []
