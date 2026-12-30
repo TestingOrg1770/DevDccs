@@ -87,7 +87,10 @@ navigation:
     roles:
       - "*"
     menu: Tech base
-    children: []
+    children:
+      - id: cmy9tmwur0002fvunwc79zh6h
+        page: docs/auth-sdk.md
+        title: Auth Sdk
   - id: cmy9tnn3h0005fvundmojipwz
     tab: Integrations
     roles:
