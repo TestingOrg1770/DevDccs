@@ -87,3 +87,8 @@ navigation:
     roles:
       - "*"
     children: []
+  - id: cmy9tnn3h0005fvundmojipwz
+    tab: Integrations
+    roles:
+      - "*"
+    children: []
